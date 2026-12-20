@@ -1,25 +1,25 @@
 {
   "pipeline": "data-backfill-v2",
-  "timestamp": "2026-12-20T19:09:57.109Z",
+  "timestamp": "2026-12-20T23:00:56.719Z",
   "dryRun": false,
   "limit": 800,
   "perPage": 200,
   "results": [
     {
       "site": "spatial-computing",
-      "fetched": 3100,
+      "fetched": 3299,
       "added": 63,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4783,
+        "summary_rate": 0.4789,
         "tag_rate": 0.4149,
-        "doi_rate": 0.998,
+        "doi_rate": 0.9979,
         "url_rate": 1,
-        "duplicate_rate": 0.0984,
-        "off_domain_rate": 0.1182,
+        "duplicate_rate": 0.0985,
+        "off_domain_rate": 0.1183,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 135,
         "__policy__": {
@@ -387,9 +387,9 @@
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4837,
-        "tag_rate": 0.4773,
-        "doi_rate": 0.9997,
+        "summary_rate": 0.4831,
+        "tag_rate": 0.4778,
+        "doi_rate": 0.9998,
         "url_rate": 1,
         "duplicate_rate": 0.1264,
         "off_domain_rate": 0.0549,
@@ -753,19 +753,19 @@
     },
     {
       "site": "ai-safety",
-      "fetched": 3000,
+      "fetched": 2799,
       "added": 90,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8842,
-        "tag_rate": 0.8904,
-        "doi_rate": 0.9969,
+        "summary_rate": 0.8846,
+        "tag_rate": 0.8905,
+        "doi_rate": 0.997,
         "url_rate": 1,
-        "duplicate_rate": 0.0418,
-        "off_domain_rate": 0.0952,
+        "duplicate_rate": 0.0419,
+        "off_domain_rate": 0.0953,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 126,
         "__policy__": {
@@ -1126,19 +1126,19 @@
     },
     {
       "site": "quantum-materials",
-      "fetched": 2575,
-      "added": 1950,
-      "total": 11865,
+      "fetched": 3100,
+      "added": 2219,
+      "total": 12116,
       "quality_gate_deny": true,
-      "quality_rule": "deny-high-duplicate",
+      "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.6014327855035819,
-        "tag_rate": 0.636409608091024,
-        "doi_rate": 0.9351875263379689,
+        "summary_rate": 0.5898811488940244,
+        "tag_rate": 0.6189336414658303,
+        "doi_rate": 0.9411521954440409,
         "url_rate": 1,
-        "duplicate_rate": 0.06793088916982722,
-        "off_domain_rate": 0.08967551622418879,
+        "duplicate_rate": 0.06635853416969296,
+        "off_domain_rate": 0.09458567183889072,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 128,
         "__policy__": {
@@ -1499,19 +1499,19 @@
     },
     {
       "site": "carbon-neutral",
-      "fetched": 2251,
-      "added": 1551,
-      "total": 11411,
+      "fetched": 2451,
+      "added": 1732,
+      "total": 11589,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.792831478398037,
-        "tag_rate": 0.8402418718780125,
-        "doi_rate": 0.9240206817982648,
+        "summary_rate": 0.7839330399516783,
+        "tag_rate": 0.8285443092587799,
+        "doi_rate": 0.9246699456381051,
         "url_rate": 1,
-        "duplicate_rate": 0.032950661642274996,
-        "off_domain_rate": 0.19577600560862327,
+        "duplicate_rate": 0.03348002416084218,
+        "off_domain_rate": 0.19518508930882733,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 134,
         "__policy__": {
@@ -1872,19 +1872,19 @@
     },
     {
       "site": "digital-twin",
-      "fetched": 2300,
-      "added": 1548,
-      "total": 11490,
+      "fetched": 2900,
+      "added": 1795,
+      "total": 11719,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8281984334203656,
-        "tag_rate": 0.8552654482158398,
-        "doi_rate": 0.9417754569190601,
+        "summary_rate": 0.8142332963563444,
+        "tag_rate": 0.8417100435190716,
+        "doi_rate": 0.9403532724635207,
         "url_rate": 1,
-        "duplicate_rate": 0.049869451697127934,
-        "off_domain_rate": 0.029852045256744994,
+        "duplicate_rate": 0.05068691867906818,
+        "off_domain_rate": 0.03148732827033023,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 126,
         "__policy__": {
@@ -2245,19 +2245,19 @@
     },
     {
       "site": "biomed-ai",
-      "fetched": 2300,
-      "added": 1755,
-      "total": 11427,
+      "fetched": 2900,
+      "added": 2078,
+      "total": 11722,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7971471077273125,
-        "tag_rate": 0.8102739126629912,
-        "doi_rate": 0.9481928765205215,
+        "summary_rate": 0.7778536085992152,
+        "tag_rate": 0.7903088210203038,
+        "doi_rate": 0.9498379116191776,
         "url_rate": 1,
-        "duplicate_rate": 0.06475890434934803,
-        "off_domain_rate": 0.04926927452524722,
+        "duplicate_rate": 0.06219075243132571,
+        "off_domain_rate": 0.045640675652619006,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 104,
         "__policy__": {
@@ -2618,21 +2618,21 @@
     },
     {
       "site": "edge-ai",
-      "fetched": 3100,
-      "added": 1946,
-      "total": 11514,
+      "fetched": 2300,
+      "added": 1420,
+      "total": 10991,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.6974118464478026,
-        "tag_rate": 0.6756991488622547,
-        "doi_rate": 0.9402466562445718,
+        "summary_rate": 0.6801928850877991,
+        "tag_rate": 0.6626330634155218,
+        "doi_rate": 0.9909016468019288,
         "url_rate": 1,
-        "duplicate_rate": 0.08893520931040473,
-        "off_domain_rate": 0.08780614903595622,
+        "duplicate_rate": 0.09516877445182421,
+        "off_domain_rate": 0.08980074606496224,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 102,
+        "confidence_distinct_values": 101,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -2991,18 +2991,18 @@
     },
     {
       "site": "neuromorphic",
-      "fetched": 2363,
+      "fetched": 2253,
       "added": 44,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4279,
-        "tag_rate": 0.2644,
-        "doi_rate": 0.9997,
+        "summary_rate": 0.4285,
+        "tag_rate": 0.2642,
+        "doi_rate": 1,
         "url_rate": 1,
-        "duplicate_rate": 0.0575,
+        "duplicate_rate": 0.0574,
         "off_domain_rate": 0.109,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 94,
@@ -3365,18 +3365,18 @@
     {
       "site": "agritech",
       "fetched": 2700,
-      "added": 1937,
-      "total": 11404,
+      "added": 1715,
+      "total": 11124,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7847246580147317,
-        "tag_rate": 0.7648193616274991,
-        "doi_rate": 0.9349351104875482,
+        "summary_rate": 0.7656418554476807,
+        "tag_rate": 0.7297734627831716,
+        "doi_rate": 0.9878640776699029,
         "url_rate": 1,
-        "duplicate_rate": 0.06690634864959663,
-        "off_domain_rate": 0.08988074359873728,
+        "duplicate_rate": 0.06886012225818051,
+        "off_domain_rate": 0.09088457389428263,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 131,
         "__policy__": {
@@ -3737,21 +3737,21 @@
     },
     {
       "site": "quantum-computing",
-      "fetched": 2800,
+      "fetched": 2400,
       "added": 245,
-      "total": 9999,
+      "total": 9996,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.5825582558255825,
-        "tag_rate": 0.602960296029603,
-        "doi_rate": 0.9547954795479549,
+        "summary_rate": 0.5712284913965586,
+        "tag_rate": 0.594437775110044,
+        "doi_rate": 0.9593837535014006,
         "url_rate": 1,
-        "duplicate_rate": 0.09850985098509851,
-        "off_domain_rate": 0.030203020302030203,
+        "duplicate_rate": 0.09863945578231292,
+        "off_domain_rate": 0.031312525010004,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 121,
+        "confidence_distinct_values": 119,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -4110,19 +4110,19 @@
     },
     {
       "site": "alien-minerals",
-      "fetched": 2209,
+      "fetched": 1610,
       "added": 349,
       "total": 9996,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7874149659863946,
-        "tag_rate": 0.837735094037615,
-        "doi_rate": 0.9494797919167667,
+        "summary_rate": 0.7693077230892357,
+        "tag_rate": 0.8184273709483794,
+        "doi_rate": 0.9802921168467387,
         "url_rate": 1,
-        "duplicate_rate": 0.05222088835534214,
-        "off_domain_rate": 0.1645658263305322,
+        "duplicate_rate": 0.057623049219687875,
+        "off_domain_rate": 0.15806322529011604,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 174,
         "__policy__": {
@@ -4483,19 +4483,19 @@
     },
     {
       "site": "biocomputing",
-      "fetched": 2500,
-      "added": 1807,
-      "total": 11160,
+      "fetched": 3099,
+      "added": 1957,
+      "total": 11302,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7940860215053763,
-        "tag_rate": 0.8238351254480287,
-        "doi_rate": 0.9404121863799283,
+        "summary_rate": 0.779065652096974,
+        "tag_rate": 0.7876482038577243,
+        "doi_rate": 0.981773137497788,
         "url_rate": 1,
-        "duplicate_rate": 0.0528673835125448,
-        "off_domain_rate": 0.07885304659498207,
+        "duplicate_rate": 0.0517607503096797,
+        "off_domain_rate": 0.08538311803220669,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 163,
         "__policy__": {
@@ -4856,19 +4856,19 @@
     },
     {
       "site": "bionic-ai",
-      "fetched": 2500,
-      "added": 1597,
-      "total": 11484,
+      "fetched": 2300,
+      "added": 1190,
+      "total": 11066,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8409961685823755,
-        "tag_rate": 0.8520550330895158,
-        "doi_rate": 0.9341692789968652,
+        "summary_rate": 0.8208024579793963,
+        "tag_rate": 0.8346285920838604,
+        "doi_rate": 0.9821977227543828,
         "url_rate": 1,
-        "duplicate_rate": 0.06574364332985022,
-        "off_domain_rate": 0.07392894461859979,
+        "duplicate_rate": 0.0664196638351708,
+        "off_domain_rate": 0.07382974878004699,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 163,
         "__policy__": {
@@ -5229,21 +5229,21 @@
     },
     {
       "site": "deep-sea-tech",
-      "fetched": 2413,
-      "added": 1684,
-      "total": 11313,
+      "fetched": 2013,
+      "added": 1174,
+      "total": 10805,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7831698046495182,
-        "tag_rate": 0.8072129408644921,
-        "doi_rate": 0.9269866525236453,
+        "summary_rate": 0.7633503007866729,
+        "tag_rate": 0.787968533086534,
+        "doi_rate": 0.9781582600647848,
         "url_rate": 1,
-        "duplicate_rate": 0.046141607000795545,
-        "off_domain_rate": 0.08132237249182357,
+        "duplicate_rate": 0.05441925034706155,
+        "off_domain_rate": 0.0875520592318371,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 170,
+        "confidence_distinct_values": 169,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -5602,392 +5602,19 @@
     },
     {
       "site": "brain-science",
-      "fetched": 4300,
-      "added": 2888,
-      "total": 11735,
+      "fetched": 3200,
+      "added": 2260,
+      "total": 11211,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.6945888368129527,
-        "tag_rate": 0.7750319556881125,
-        "doi_rate": 0.907967618236046,
+        "summary_rate": 0.65997680849166,
+        "tag_rate": 0.7450718044777451,
+        "doi_rate": 0.9779680670769779,
         "url_rate": 1,
-        "duplicate_rate": 0.08155091606305923,
-        "off_domain_rate": 0.07396676608436302,
-        "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 162,
-        "__policy__": {
-          "id": "quality-guard",
-          "version": 2,
-          "description": "质量红线策略（2026-10-08 落地为 v1，同日修正度量为 v2，KnowledgeGuard 的可执行形态）。此前护栏矩阵只覆盖 publish/ingest/evolve 三类「流程」策略，没有任何一条能拦住「质量」——实测后果：摘要完整度 74.0%（最差站 neuromorphic 42.4%）、标签率 68.4%（最差站 25.9%）、DOI 覆盖 91.4%（最差站 75.5%，而「每条带 DOI」是对外核心卖点）、confidence 完全退化为 f(source) 的确定性映射（crossref=0.70 / openalex=0.72 / europepmc=0.80 / pubmed=0.82 …）信息量为零。本策略把红线写成可执行判据，与 publish/ingest/evolve 同引擎（tools/guard-eval.mjs）、同语义（默认拒绝、显式放行）。指标由 operations-plan/pipeline-quality-gate.js 预先计算后作为上下文传入，策略本身不做计算——JSON-logic 引擎无函数能力，与 OPA/Rego 的「计算在外、判定在内」分工一致。",
-          "default": "deny",
-          "thresholds": {
-            "summary_rate_min": 0.6,
-            "tag_rate_min": 0.5,
-            "doi_rate_min": 0.85,
-            "url_rate_min": 0.99,
-            "duplicate_rate_max": 0.01,
-            "boilerplate_rate_max": 0.05,
-            "off_domain_rate_max": 0.85,
-            "confidence_distinct_values_min": 20,
-            "off_domain_rate_extreme_max": 0.85
-          },
-          "metric_correction": "v2 修正了一个会误拦 3 个站的度量错误（duplicate_rate）。v1 的定义是「站内同名记录数/总数」，它把两种完全不同的现象混为一谈：(a) 同一文献被多次入库（真重复，计数虚高，必须拦截）；(b) 不同文献恰同名（如 brain-science 的「Editorial Board」×394，是 394 篇 DOI 各不相同的期刊社论页；privacy-computing 的「vantage6」×140，140 篇 DOI 各不相同的真实记录）。2026-10-08 实测按 dedupeKey（有 DOI 用 DOI、无 DOI 用标题+作者）重算，30 站真重复加权 0.00%（仅 carbon-neutral 2 条），而 v1 口径报出加权 10.7%。v1 的 0.12 阈值因此把 brain-science / edge-ai / exo-science 三个站错误压到 10000 容量——它们唯一的不达标项是一个不存在的重复问题。v2 把 duplicate_rate 改为真重复语义（阈值 0.01，非零即视为入库缺陷报警），另设 title_collision_rate 作纯诊断指标（不参与任何判定），并把前置页噪声拆成独立指标 boilerplate_rate 单独治理——它是内容质量问题，不是重复问题，混在一起会让阈值失去意义。同类错误此前已出现一次：v2 全面提升报告用 e.title 而非 e.name 计算重名率，得出「重名 0.0%（严格口径）」的错误结论。度量口径与字段口径必须同口径，否则门禁就是在为一个不存在的理由阻断。",
-          "rules": [
-            {
-              "id": "deny-fake-confidence",
-              "description": "confidence 退化为其来源（source）字段的确定性函数：同一来源的所有记录 confidence 完全相同，等于「来源」被复制了一份，不提供任何质量信号，阻断。2026-10-08 实测旧置信度为 crossref=0.70 / openalex=0.72 / europepmc=0.80 / pubmed=0.82 … 的单值映射，30 站全部命中此规则。",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "confidence_source_deterministic"
-                      },
-                      1
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-empty-confidence",
-              "description": "confidence 取值集合为空：无法评估质量，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "==": [
-                      {
-                        "var": "confidence_distinct_values"
-                      },
-                      0
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-low-confidence-entropy",
-              "description": "confidence 取值种类少于 20：分布坍缩为 f(source) 的确定性映射，等于没有质量信号，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "<": [
-                      {
-                        "var": "confidence_distinct_values"
-                      },
-                      20
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-low-summary",
-              "description": "摘要完整度低于 60%：检索与 RAG 均无法工作，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "<": [
-                      {
-                        "var": "summary_rate"
-                      },
-                      0.6
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-low-tag",
-              "description": "标签率低于 50%：图谱边密度不足以支撑交叉检索，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "<": [
-                      {
-                        "var": "tag_rate"
-                      },
-                      0.5
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-low-doi",
-              "description": "DOI 覆盖低于 85%：直接违反对外核心卖点「每条带 DOI 可独立复核」，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "<": [
-                      {
-                        "var": "doi_rate"
-                      },
-                      0.85
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-low-url",
-              "description": "溯源 URL 覆盖低于 99%：读者无法跳转到原文，阻断",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    "<": [
-                      {
-                        "var": "url_rate"
-                      },
-                      0.99
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-high-duplicate",
-              "description": "真重复率高于 1%：同一文献被多次入库，对外计数虚高，阻断。阈值从 v1 的 0.12 收紧到 0.01——v2 修正度量后发现 30 站真重复加权 0.00%（按 dedupeKey：有 DOI 用 DOI、无 DOI 用标题+作者），正常情况下应恒为 0；非零意味着去重逻辑或字段合并逻辑失效，属于入库缺陷而非可容忍的常态。阈值收紧的前提是度量已修正：在 v1 的「同名即重复」口径下 0.01 会让全部 30 站卡死（见 metric_correction）。诊断用 title_collision_rate 不参与任何判定。",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    ">": [
-                      {
-                        "var": "duplicate_rate"
-                      },
-                      0.01
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-high-boilerplate",
-              "description": "前置页噪声占比高于 5%：阻断。判据是「标题命中泛化词表 AND 无摘要 AND 无标签」的三重与——三重条件缺一即保留，因此不会误删「vantage6」×140、「mh370: mathematical proof...」×95 这类标题虽短但带摘要的真实出版物。实测 30 站加权 1.89%、最高 brain-science 8.27%（827 条 Editorial Board / Issue Information / Contents 等期刊前置元数据，全部零摘要零标签）。这类记录对检索与统计只有噪声：它们既不参与 RAG 也不构成图谱节点，却占据容量配额并抬高重名计数。这是内容质量问题，与重复问题无关，故单列指标与规则。",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    ">": [
-                      {
-                        "var": "boilerplate_rate"
-                      },
-                      0.05
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "deny-off-domain",
-              "description": "领域错配率高于 85%：站点内容整体偏离目标领域（通常是检索配置错误或站点被污染），阻断。注意 0.35~0.85 区间只是观察项、不拦——实测 30 站错配 2.9%~22.5%，绝对水平远低于阈值，该规则实际只覆盖「站点级配置事故」这一极端情形，收紧阈值需要先建立可靠的领域相关性判据（A4）。",
-              "allow": false,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    ">": [
-                      {
-                        "var": "off_domain_rate"
-                      },
-                      0.85
-                    ]
-                  }
-                ]
-              }
-            },
-            {
-              "id": "allow-quality-release",
-              "description": "全部质量红线达标：放行发布",
-              "allow": true,
-              "when": {
-                "all": [
-                  {
-                    "==": [
-                      {
-                        "var": "action"
-                      },
-                      "quality_check"
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "summary_rate"
-                      },
-                      0.6
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "tag_rate"
-                      },
-                      0.5
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "doi_rate"
-                      },
-                      0.85
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "url_rate"
-                      },
-                      0.99
-                    ]
-                  },
-                  {
-                    "<=": [
-                      {
-                        "var": "duplicate_rate"
-                      },
-                      0.01
-                    ]
-                  },
-                  {
-                    "<=": [
-                      {
-                        "var": "boilerplate_rate"
-                      },
-                      0.05
-                    ]
-                  },
-                  {
-                    "<=": [
-                      {
-                        "var": "confidence_source_deterministic"
-                      },
-                      0
-                    ]
-                  },
-                  {
-                    ">=": [
-                      {
-                        "var": "confidence_distinct_values"
-                      },
-                      20
-                    ]
-                  }
-                ]
-              }
-            }
-          ],
-          "rule_order_note": "JSON-logic 顺序匹配、首中即决：所有 deny 红线必须排在 allow 之前，否则一条达标记录会先命中 allow、其后的红线规则永远无法被评估。新增规则时必须追加到 allow-quality-release 之前，并同步更新 operations-plan/pipeline-quality-gate.js 的自测用例。",
-          "thresholds_note": "thresholds 块是给人看的说明性副本，策略判定只读 rules[].when 里的字面量——两者若漂移，以 rules 为准。off_domain_rate 与 title_collision_rate 均为观察指标，不参与放行判定。"
-        }
-      },
-      "dryRun": false
-    },
-    {
-      "site": "life-science",
-      "fetched": 3200,
-      "added": 602,
-      "total": 9992,
-      "quality_gate_deny": true,
-      "quality_rule": "deny-low-tag",
-      "metrics": {
-        "action": "quality_check",
-        "summary_rate": 0.717173738991193,
-        "tag_rate": 0.4463570856685348,
-        "doi_rate": 0.9624699759807847,
-        "url_rate": 1,
-        "duplicate_rate": 0.0844675740592474,
-        "off_domain_rate": 0.15302241793434748,
+        "duplicate_rate": 0.08643296762108643,
+        "off_domain_rate": 0.08482740165908483,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 159,
         "__policy__": {
@@ -6347,22 +5974,395 @@
       "dryRun": false
     },
     {
+      "site": "life-science",
+      "fetched": 2600,
+      "added": 602,
+      "total": 9985,
+      "quality_gate_deny": true,
+      "quality_rule": "deny-low-tag",
+      "metrics": {
+        "action": "quality_check",
+        "summary_rate": 0.7101652478718077,
+        "tag_rate": 0.42653980971457184,
+        "doi_rate": 0.9832749123685528,
+        "url_rate": 1,
+        "duplicate_rate": 0.08522784176264396,
+        "off_domain_rate": 0.15603405107661492,
+        "confidence_source_deterministic": 0,
+        "confidence_distinct_values": 157,
+        "__policy__": {
+          "id": "quality-guard",
+          "version": 2,
+          "description": "质量红线策略（2026-10-08 落地为 v1，同日修正度量为 v2，KnowledgeGuard 的可执行形态）。此前护栏矩阵只覆盖 publish/ingest/evolve 三类「流程」策略，没有任何一条能拦住「质量」——实测后果：摘要完整度 74.0%（最差站 neuromorphic 42.4%）、标签率 68.4%（最差站 25.9%）、DOI 覆盖 91.4%（最差站 75.5%，而「每条带 DOI」是对外核心卖点）、confidence 完全退化为 f(source) 的确定性映射（crossref=0.70 / openalex=0.72 / europepmc=0.80 / pubmed=0.82 …）信息量为零。本策略把红线写成可执行判据，与 publish/ingest/evolve 同引擎（tools/guard-eval.mjs）、同语义（默认拒绝、显式放行）。指标由 operations-plan/pipeline-quality-gate.js 预先计算后作为上下文传入，策略本身不做计算——JSON-logic 引擎无函数能力，与 OPA/Rego 的「计算在外、判定在内」分工一致。",
+          "default": "deny",
+          "thresholds": {
+            "summary_rate_min": 0.6,
+            "tag_rate_min": 0.5,
+            "doi_rate_min": 0.85,
+            "url_rate_min": 0.99,
+            "duplicate_rate_max": 0.01,
+            "boilerplate_rate_max": 0.05,
+            "off_domain_rate_max": 0.85,
+            "confidence_distinct_values_min": 20,
+            "off_domain_rate_extreme_max": 0.85
+          },
+          "metric_correction": "v2 修正了一个会误拦 3 个站的度量错误（duplicate_rate）。v1 的定义是「站内同名记录数/总数」，它把两种完全不同的现象混为一谈：(a) 同一文献被多次入库（真重复，计数虚高，必须拦截）；(b) 不同文献恰同名（如 brain-science 的「Editorial Board」×394，是 394 篇 DOI 各不相同的期刊社论页；privacy-computing 的「vantage6」×140，140 篇 DOI 各不相同的真实记录）。2026-10-08 实测按 dedupeKey（有 DOI 用 DOI、无 DOI 用标题+作者）重算，30 站真重复加权 0.00%（仅 carbon-neutral 2 条），而 v1 口径报出加权 10.7%。v1 的 0.12 阈值因此把 brain-science / edge-ai / exo-science 三个站错误压到 10000 容量——它们唯一的不达标项是一个不存在的重复问题。v2 把 duplicate_rate 改为真重复语义（阈值 0.01，非零即视为入库缺陷报警），另设 title_collision_rate 作纯诊断指标（不参与任何判定），并把前置页噪声拆成独立指标 boilerplate_rate 单独治理——它是内容质量问题，不是重复问题，混在一起会让阈值失去意义。同类错误此前已出现一次：v2 全面提升报告用 e.title 而非 e.name 计算重名率，得出「重名 0.0%（严格口径）」的错误结论。度量口径与字段口径必须同口径，否则门禁就是在为一个不存在的理由阻断。",
+          "rules": [
+            {
+              "id": "deny-fake-confidence",
+              "description": "confidence 退化为其来源（source）字段的确定性函数：同一来源的所有记录 confidence 完全相同，等于「来源」被复制了一份，不提供任何质量信号，阻断。2026-10-08 实测旧置信度为 crossref=0.70 / openalex=0.72 / europepmc=0.80 / pubmed=0.82 … 的单值映射，30 站全部命中此规则。",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "confidence_source_deterministic"
+                      },
+                      1
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-empty-confidence",
+              "description": "confidence 取值集合为空：无法评估质量，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "==": [
+                      {
+                        "var": "confidence_distinct_values"
+                      },
+                      0
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-low-confidence-entropy",
+              "description": "confidence 取值种类少于 20：分布坍缩为 f(source) 的确定性映射，等于没有质量信号，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "<": [
+                      {
+                        "var": "confidence_distinct_values"
+                      },
+                      20
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-low-summary",
+              "description": "摘要完整度低于 60%：检索与 RAG 均无法工作，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "<": [
+                      {
+                        "var": "summary_rate"
+                      },
+                      0.6
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-low-tag",
+              "description": "标签率低于 50%：图谱边密度不足以支撑交叉检索，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "<": [
+                      {
+                        "var": "tag_rate"
+                      },
+                      0.5
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-low-doi",
+              "description": "DOI 覆盖低于 85%：直接违反对外核心卖点「每条带 DOI 可独立复核」，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "<": [
+                      {
+                        "var": "doi_rate"
+                      },
+                      0.85
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-low-url",
+              "description": "溯源 URL 覆盖低于 99%：读者无法跳转到原文，阻断",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    "<": [
+                      {
+                        "var": "url_rate"
+                      },
+                      0.99
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-high-duplicate",
+              "description": "真重复率高于 1%：同一文献被多次入库，对外计数虚高，阻断。阈值从 v1 的 0.12 收紧到 0.01——v2 修正度量后发现 30 站真重复加权 0.00%（按 dedupeKey：有 DOI 用 DOI、无 DOI 用标题+作者），正常情况下应恒为 0；非零意味着去重逻辑或字段合并逻辑失效，属于入库缺陷而非可容忍的常态。阈值收紧的前提是度量已修正：在 v1 的「同名即重复」口径下 0.01 会让全部 30 站卡死（见 metric_correction）。诊断用 title_collision_rate 不参与任何判定。",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    ">": [
+                      {
+                        "var": "duplicate_rate"
+                      },
+                      0.01
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-high-boilerplate",
+              "description": "前置页噪声占比高于 5%：阻断。判据是「标题命中泛化词表 AND 无摘要 AND 无标签」的三重与——三重条件缺一即保留，因此不会误删「vantage6」×140、「mh370: mathematical proof...」×95 这类标题虽短但带摘要的真实出版物。实测 30 站加权 1.89%、最高 brain-science 8.27%（827 条 Editorial Board / Issue Information / Contents 等期刊前置元数据，全部零摘要零标签）。这类记录对检索与统计只有噪声：它们既不参与 RAG 也不构成图谱节点，却占据容量配额并抬高重名计数。这是内容质量问题，与重复问题无关，故单列指标与规则。",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    ">": [
+                      {
+                        "var": "boilerplate_rate"
+                      },
+                      0.05
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deny-off-domain",
+              "description": "领域错配率高于 85%：站点内容整体偏离目标领域（通常是检索配置错误或站点被污染），阻断。注意 0.35~0.85 区间只是观察项、不拦——实测 30 站错配 2.9%~22.5%，绝对水平远低于阈值，该规则实际只覆盖「站点级配置事故」这一极端情形，收紧阈值需要先建立可靠的领域相关性判据（A4）。",
+              "allow": false,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    ">": [
+                      {
+                        "var": "off_domain_rate"
+                      },
+                      0.85
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "allow-quality-release",
+              "description": "全部质量红线达标：放行发布",
+              "allow": true,
+              "when": {
+                "all": [
+                  {
+                    "==": [
+                      {
+                        "var": "action"
+                      },
+                      "quality_check"
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "summary_rate"
+                      },
+                      0.6
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "tag_rate"
+                      },
+                      0.5
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "doi_rate"
+                      },
+                      0.85
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "url_rate"
+                      },
+                      0.99
+                    ]
+                  },
+                  {
+                    "<=": [
+                      {
+                        "var": "duplicate_rate"
+                      },
+                      0.01
+                    ]
+                  },
+                  {
+                    "<=": [
+                      {
+                        "var": "boilerplate_rate"
+                      },
+                      0.05
+                    ]
+                  },
+                  {
+                    "<=": [
+                      {
+                        "var": "confidence_source_deterministic"
+                      },
+                      0
+                    ]
+                  },
+                  {
+                    ">=": [
+                      {
+                        "var": "confidence_distinct_values"
+                      },
+                      20
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "rule_order_note": "JSON-logic 顺序匹配、首中即决：所有 deny 红线必须排在 allow 之前，否则一条达标记录会先命中 allow、其后的红线规则永远无法被评估。新增规则时必须追加到 allow-quality-release 之前，并同步更新 operations-plan/pipeline-quality-gate.js 的自测用例。",
+          "thresholds_note": "thresholds 块是给人看的说明性副本，策略判定只读 rules[].when 里的字面量——两者若漂移，以 rules 为准。off_domain_rate 与 title_collision_rate 均为观察指标，不参与放行判定。"
+        }
+      },
+      "dryRun": false
+    },
+    {
       "site": "new-energy",
-      "fetched": 2900,
+      "fetched": 2698,
       "added": 291,
-      "total": 10000,
+      "total": 9999,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4344,
-        "tag_rate": 0.4586,
-        "doi_rate": 0.9728,
+        "summary_rate": 0.43004300430043,
+        "tag_rate": 0.44854485448544856,
+        "doi_rate": 0.9835983598359836,
         "url_rate": 1,
-        "duplicate_rate": 0.0869,
-        "off_domain_rate": 0.0293,
+        "duplicate_rate": 0.08660866086608661,
+        "off_domain_rate": 0.029902990299029902,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 104,
+        "confidence_distinct_values": 103,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -6721,21 +6721,21 @@
     },
     {
       "site": "nuclear-energy",
-      "fetched": 2900,
+      "fetched": 2500,
       "added": 442,
       "total": 9997,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.5450635190557167,
-        "tag_rate": 0.5149544863459038,
-        "doi_rate": 0.9670901270381115,
+        "summary_rate": 0.5279583875162549,
+        "tag_rate": 0.4955486645993798,
+        "doi_rate": 0.9875962788836651,
         "url_rate": 1,
-        "duplicate_rate": 0.1101330399119736,
-        "off_domain_rate": 0.14434330299089726,
+        "duplicate_rate": 0.11043312993898169,
+        "off_domain_rate": 0.15304591377413224,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 143,
+        "confidence_distinct_values": 142,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -7094,19 +7094,19 @@
     },
     {
       "site": "robot-parts",
-      "fetched": 2340,
+      "fetched": 1940,
       "added": 162,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.513,
-        "tag_rate": 0.5002,
-        "doi_rate": 0.9917,
+        "summary_rate": 0.5111,
+        "tag_rate": 0.5001,
+        "doi_rate": 0.991,
         "url_rate": 1,
-        "duplicate_rate": 0.0824,
-        "off_domain_rate": 0.0311,
+        "duplicate_rate": 0.0823,
+        "off_domain_rate": 0.0312,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 144,
         "__policy__": {
@@ -7467,19 +7467,19 @@
     },
     {
       "site": "tcm-tools",
-      "fetched": 2900,
+      "fetched": 2300,
       "added": 153,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4171,
-        "tag_rate": 0.4378,
-        "doi_rate": 0.9875,
+        "summary_rate": 0.4157,
+        "tag_rate": 0.4367,
+        "doi_rate": 0.9873,
         "url_rate": 1,
-        "duplicate_rate": 0.0784,
-        "off_domain_rate": 0.1603,
+        "duplicate_rate": 0.0779,
+        "off_domain_rate": 0.1602,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 149,
         "__policy__": {
@@ -7840,21 +7840,21 @@
     },
     {
       "site": "genetech-tools",
-      "fetched": 2700,
-      "added": 2129,
-      "total": 11697,
+      "fetched": 2300,
+      "added": 1738,
+      "total": 11294,
       "quality_gate_deny": true,
-      "quality_rule": "deny-high-duplicate",
+      "quality_rule": "deny-low-tag",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7897751560229118,
-        "tag_rate": 0.5250919039069847,
-        "doi_rate": 0.9402410874583227,
+        "summary_rate": 0.7658933947228617,
+        "tag_rate": 0.4874269523640871,
+        "doi_rate": 0.9891978041437932,
         "url_rate": 1,
-        "duplicate_rate": 0.12233906129776866,
-        "off_domain_rate": 0.0752329657177054,
+        "duplicate_rate": 0.12661590224898175,
+        "off_domain_rate": 0.07906853196387463,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 134,
+        "confidence_distinct_values": 135,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -8213,21 +8213,21 @@
     },
     {
       "site": "exo-science",
-      "fetched": 2250,
-      "added": 1415,
-      "total": 11114,
+      "fetched": 1613,
+      "added": 800,
+      "total": 10502,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.7982724491632176,
-        "tag_rate": 0.7833363325535361,
-        "doi_rate": 0.9183912182832463,
+        "summary_rate": 0.7955627499523901,
+        "tag_rate": 0.7736621595886498,
+        "doi_rate": 0.9758141306417825,
         "url_rate": 1,
-        "duplicate_rate": 0.1361346050026993,
-        "off_domain_rate": 0.10248335432787475,
+        "duplicate_rate": 0.1400685583698343,
+        "off_domain_rate": 0.09988573605027613,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 174,
+        "confidence_distinct_values": 172,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -8586,19 +8586,19 @@
     },
     {
       "site": "agent-ecosystem",
-      "fetched": 2700,
-      "added": 1924,
-      "total": 11787,
+      "fetched": 2698,
+      "added": 1744,
+      "total": 11601,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8385509459574108,
-        "tag_rate": 0.8192924408246373,
-        "doi_rate": 0.9226266225502673,
+        "summary_rate": 0.821825704680631,
+        "tag_rate": 0.7832945435738299,
+        "doi_rate": 0.9690543918627704,
         "url_rate": 1,
-        "duplicate_rate": 0.10503096631882583,
-        "off_domain_rate": 0.031899550352082806,
+        "duplicate_rate": 0.10611154210843893,
+        "off_domain_rate": 0.03741056805447806,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 139,
         "__policy__": {
@@ -8959,21 +8959,21 @@
     },
     {
       "site": "embodied-ai",
-      "fetched": 2661,
-      "added": 1873,
-      "total": 11677,
+      "fetched": 2261,
+      "added": 1471,
+      "total": 11271,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8335188832748137,
-        "tag_rate": 0.8106534212554595,
-        "doi_rate": 0.9201849790185835,
+        "summary_rate": 0.8143021914648212,
+        "tag_rate": 0.7888386123680241,
+        "doi_rate": 0.968769408215775,
         "url_rate": 1,
-        "duplicate_rate": 0.10079643744112357,
-        "off_domain_rate": 0.038451657103708146,
+        "duplicate_rate": 0.10247537929198829,
+        "off_domain_rate": 0.042409724070623725,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 155,
+        "confidence_distinct_values": 154,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -9332,19 +9332,19 @@
     },
     {
       "site": "synbio-manufacturing",
-      "fetched": 2900,
+      "fetched": 2300,
       "added": 282,
-      "total": 10000,
+      "total": 9999,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.528,
-        "tag_rate": 0.5249,
-        "doi_rate": 0.9696,
+        "summary_rate": 0.5289528952895289,
+        "tag_rate": 0.5140514051405141,
+        "doi_rate": 0.9852985298529853,
         "url_rate": 1,
-        "duplicate_rate": 0.1009,
-        "off_domain_rate": 0.0744,
+        "duplicate_rate": 0.10131013101310131,
+        "off_domain_rate": 0.0772077207720772,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 146,
         "__policy__": {
@@ -9705,19 +9705,19 @@
     },
     {
       "site": "semiconductor",
-      "fetched": 2670,
+      "fetched": 2070,
       "added": 112,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4519,
-        "tag_rate": 0.4428,
-        "doi_rate": 0.9797,
+        "summary_rate": 0.4587,
+        "tag_rate": 0.4425,
+        "doi_rate": 0.9819,
         "url_rate": 1,
-        "duplicate_rate": 0.1035,
-        "off_domain_rate": 0.0916,
+        "duplicate_rate": 0.1031,
+        "off_domain_rate": 0.0917,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 133,
         "__policy__": {
@@ -10078,21 +10078,21 @@
     },
     {
       "site": "ai4science",
-      "fetched": 3300,
-      "added": 2268,
-      "total": 12146,
+      "fetched": 2500,
+      "added": 1868,
+      "total": 11748,
       "quality_gate_deny": true,
       "quality_rule": "deny-high-duplicate",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8191174049069653,
-        "tag_rate": 0.7718590482463362,
-        "doi_rate": 0.9237609089412152,
+        "summary_rate": 0.8000510725229827,
+        "tag_rate": 0.7581716036772217,
+        "doi_rate": 0.9711440245148111,
         "url_rate": 1,
-        "duplicate_rate": 0.09451671332125802,
-        "off_domain_rate": 0.06899390745924584,
+        "duplicate_rate": 0.10572012257405516,
+        "off_domain_rate": 0.07507660878447395,
         "confidence_source_deterministic": 0,
-        "confidence_distinct_values": 123,
+        "confidence_distinct_values": 121,
         "__policy__": {
           "id": "quality-guard",
           "version": 2,
@@ -10451,19 +10451,19 @@
     },
     {
       "site": "low-altitude",
-      "fetched": 1051,
+      "fetched": 851,
       "added": 112,
       "total": 10000,
       "quality_gate_deny": true,
       "quality_rule": "deny-low-tag",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.8666,
-        "tag_rate": 0.4808,
-        "doi_rate": 0.9842,
+        "summary_rate": 0.8749,
+        "tag_rate": 0.4927,
+        "doi_rate": 0.9831,
         "url_rate": 1,
-        "duplicate_rate": 0.104,
-        "off_domain_rate": 0.031,
+        "duplicate_rate": 0.1039,
+        "off_domain_rate": 0.0311,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 158,
         "__policy__": {
@@ -10831,12 +10831,12 @@
       "quality_rule": "deny-low-summary",
       "metrics": {
         "action": "quality_check",
-        "summary_rate": 0.4143,
-        "tag_rate": 0.4006,
-        "doi_rate": 0.9989,
+        "summary_rate": 0.4144,
+        "tag_rate": 0.4005,
+        "doi_rate": 0.9988,
         "url_rate": 1,
-        "duplicate_rate": 0.0676,
-        "off_domain_rate": 0.0656,
+        "duplicate_rate": 0.0674,
+        "off_domain_rate": 0.0657,
         "confidence_source_deterministic": 0,
         "confidence_distinct_values": 99,
         "__policy__": {
